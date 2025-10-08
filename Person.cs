@@ -2,12 +2,13 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Threading.Channels;
 using System.Threading.Tasks;
 
 namespace GitDemo
 {
-    internal class film
+    internal class Person
     {
-        public string filmNamn { get; set; }
+        string[] strings = new string[3] { "Hejsan", "Sverige", "!" };
     }
 }
