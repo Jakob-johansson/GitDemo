@@ -9,6 +9,10 @@ namespace GitDemo
 {
     internal class Person
     {
+<<<<<<< HEAD
         
+=======
+        string[] strings = new string[3] { "Hejsan", "Sverige", "!" };
+>>>>>>> person
     }
 }
